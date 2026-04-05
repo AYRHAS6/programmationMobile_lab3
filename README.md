@@ -28,7 +28,7 @@ L'application est composée de deux écrans principaux :
 
  ***Flux de Navigation Complet***
  --------------------------------
-##  Flux de Navigation Complet
+
 
 ```
 ┌─────────────────────────────────────────────────────────────┐

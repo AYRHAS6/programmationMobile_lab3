@@ -147,7 +147,15 @@ Exemple 3 : @gmail.com (pas d'identifiant)
 
 Resultat: Un message Toast apparaît : "Email invalide."
 
+![1](https://github.com/user-attachments/assets/f02847d0-9439-4400-8213-0920d481a603)
+
+
 ------> Ainsi , si l'utilisateur remplit tous les champs correctement il naviguera  vers SecondActivity 
+
+![2](https://github.com/user-attachments/assets/75c58a6f-f549-4195-902f-b2833fc028ed)
+
+![3](https://github.com/user-attachments/assets/62ecb368-1b39-415c-b60a-584ce95f890c)
+
 
 ### Test 3 : Fonction Partager
 
@@ -160,5 +168,6 @@ Un sélecteur d'applications s'affiche (Intent Chooser) et liste des apps dispon
 
 Le titre du sélecteur est : "Partager via"
 
+![4](https://github.com/user-attachments/assets/5a241d1b-dc86-4973-8bb7-74ea3420fc38)
 
  
